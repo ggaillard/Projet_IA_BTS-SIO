@@ -6,7 +6,7 @@
 Flask==2.3.3
 
 # Client HTTP pour l'API Mistral
-requests==2.31.0
+requests==2.33.0
 
 # Base de données SQLite (intégrée à Python)
 # sqlite3 est inclus dans Python par défaut
@@ -21,7 +21,7 @@ python-dotenv==1.0.0
 bandit==1.7.5
 
 # Utilitaires pour les tests de charge (optionnel)
-# requests[security]==2.31.0
+# requests[security]==2.33.0
 
 # 📝 NOTES POUR L'INSTALLATION:
 # 
